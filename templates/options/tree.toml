@@ -1,0 +1,22 @@
+# An option: locked branches for cognition-tree.
+#
+# A locked branch opens like a game subclass: only after steps in other branches are done.
+# Until then it has no repository and no steps, and the map draws it as a seed with roots
+# to the steps it waits for. Copy this file into the hub when the first such branch
+# appears, and keep a readable table of the same branches in the hub's README.md.
+# The learner may open a locked branch earlier at any time.
+#
+# The full format is in cognition-tree's docs/DATA.md, under "Locks".
+
+schema = 1
+
+# [[locked]]
+# id = "networks"
+# title = "Networks"
+# note = "By hand, against my own machine."
+# source = { title = "A free guide", url = "https://example.com/guide" }
+#
+# [[locked.requires]]
+# repo = "learn-shell"          # the folder name of the branch
+# step = "2a"                   # the ID of a step in its checklist
+# label = "Final check of the shell stage"
