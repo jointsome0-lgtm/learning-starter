@@ -33,20 +33,39 @@ Two more things about agy that matter for this flow:
 
 Not checked: whether the agent's body replaces all of agy's built-in instructions or only part of them, and how a session behaves when a drill waits on a background command. The first real sessions will show; adjust `tutor.md` from them.
 
-## Other agents, in short
+## Claude Code
 
-The same idea, as the learner behind this kit set it up. Mentioned for whoever uses these tools; nothing here is needed for agy.
+[claude-code/settings.json](claude-code/settings.json): a deny list for the tools a tutor never uses. It is the file the learner behind this kit keeps in every learning repository, as it is.
 
-- **Claude Code.** A `.claude/settings.json` in each learning repository that denies the tools a tutor never needs:
+```sh
+mkdir -p ~/learn/<branch>/.claude
+cp harness/claude-code/settings.json ~/learn/<branch>/.claude/settings.json
+```
 
-  ```json
-  {
-    "permissions": {
-      "deny": ["Agent", "Workflow", "Artifact", "ScheduleWakeup", "CronCreate", "RemoteTrigger"]
-    }
-  }
-  ```
+- A bare tool name, such as `Agent` or `CronCreate`, switches that tool off: subagents, workflows, artifacts, scheduling, remote triggers.
+- `mcp__<server>` switches off a whole connector. The ones listed are that learner's; replace them with the connectors you have and do not want in a lesson, and delete the rest.
+- The file is per repository, so other projects keep their tools. Put it in the hub too if you work there.
 
-  Add the connectors you have and do not want in a lesson, each as `mcp__<server>`.
+## Codex
 
-- **Codex.** A small launcher that starts `codex` with its own short instructions file in place of the default base prompt (`-c model_instructions_file=…`), switches off apps, plugins, multi-agent, browser and computer use, hooks and memories with `--disable`, and disables every skill and MCP server it finds. The instructions file is the same text as `agy/tutor.md`, plus one Codex matter: a single command's output is cut near 10k tokens, so the files read at the start of a session are split over two or three calls.
+[codex/codex-learn](codex/codex-learn) and [codex/codex-learn-instructions.md](codex/codex-learn-instructions.md): a launcher that starts `codex` as a tutor, and the instructions it starts with.
+
+```sh
+cp harness/codex/codex-learn harness/codex/codex-learn-instructions.md ~/learn/
+ln -s ~/learn/codex-learn ~/.local/bin/codex-learn
+
+cd ~/learn/<branch>
+codex-learn
+```
+
+What the launcher does:
+
+- **Its own instructions.** `model_instructions_file` puts the short tutoring text in place of Codex's default base prompt. The file must stay beside the script.
+- **Features off.** Apps, plugins, multi-agent, browser and computer use, goals, the sleep tool, hooks and memories.
+- **Skills and MCP servers off.** It finds every `SKILL.md` in the usual places and every server in `~/.codex/config.toml` and disables each for this session only. Nothing in the config is changed.
+- **Sandbox and approvals.** Writes stay inside the workspace, and approval requests go to Codex's reviewing subagent, not to a prompt for every commit. Change these three lines to your own taste before using it.
+- **tmux.** It passes `TMUX` and `TMUX_PANE` through, for drills that open a pane.
+
+The instructions file is the same text as [agy/tutor.md](agy/tutor.md) plus what is specific to Codex: one command's output is cut near 10k tokens, so the files read at the start of a session are split over two or three calls; and Codex does not wake up when a background command ends, so after opening a drill pane the tutor yields and the learner writes when done. It assumes the root is `~/learn`; edit the paths if yours differs.
+
+Both were written against the Codex and Claude Code versions of late 2026. Flag and tool names move between versions: if a session starts with a warning about an unknown feature or tool, drop that line.

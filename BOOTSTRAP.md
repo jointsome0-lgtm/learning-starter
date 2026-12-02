@@ -134,7 +134,7 @@ Open <http://127.0.0.1:4747/> together. It redraws itself as the checklists chan
 
 ## Phase 8 · A lean harness
 
-Optional, and best after a few real sessions. A tutor needs few tools, and every tool the agent does not need costs context and attention in each session. [harness/](harness/README.md) has a small tutor agent for `agy` and notes for other tools. Offer it; install only with their consent.
+Optional, and best after a few real sessions. A tutor needs few tools, and every tool the agent does not need costs context and attention in each session. [harness/](harness/README.md) has a small tutor agent for `agy`, a deny list for Claude Code and a launcher for Codex, each ready to copy. Offer it; install only with their consent.
 
 ## After setup
 

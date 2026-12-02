@@ -31,7 +31,7 @@ agy
 | [templates/stage/](templates/stage/) | One stage of a branch: its checklist and session record |
 | [templates/options/](templates/options/) | Things to add only if wanted: experience points, locked branches |
 | [examples/](examples/README.md) | Another learner's files, for reference |
-| [harness/](harness/README.md) | A small tutor agent for `agy`, and notes for other agents |
+| [harness/](harness/README.md) | Settings that keep the agent lean: a tutor agent for `agy`, a deny list for Claude Code, a launcher for Codex |
 
 ## How it works
 
