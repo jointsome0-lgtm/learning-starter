@@ -55,23 +55,23 @@ Hold back:
 ## Phase 2 · The profile
 
 1. Show a short draft in the chat, in their language: what they want, what they have done, how they like to learn, what is unknown. Ask what is wrong and what should be left out. They may remove anything.
-2. Write the agreed version into `LEARNER.md` in the hub, following the form there. Every line carries a type and today's date:
+2. Ask in which language their files should be written; it may differ from the language of talk, and if they do not care it is the language of talk. Record it in section 2 of the hub's `TUTORING.md`. The templates are in English: when you fill one in, write it in the learner's language, headings and fixed text included. Four things stay as they are, because the map reads them: the header `| Branch | Repository |` of the hub table, the word `checklist` in a checklist heading (`чек-лист` also works), the line `Parts: in order`, and the `{N XP}` tag.
+3. Write the agreed version into `LEARNER.md` in the hub, following the form there. Every line carries a type and today's date:
    - **reported**: they said it. Everything from the conversation is this type, their skills included.
    - **observed**: you saw them do it. Nothing is observed yet.
    - **assumed**: your inference. Use it rarely, mark it, and ask about it later.
    - **unknown**: not established. A level nobody has checked belongs here.
-3. Keep it short. A line belongs in the profile only if the next tutor would teach differently because of it.
-4. Commit. Tick phases 1 and 2 in `SETUP.md`.
+4. Keep it short. A line belongs in the profile only if the next tutor would teach differently because of it.
+5. Commit. Tick phases 1 and 2 in `SETUP.md`.
 
 ## Phase 3 · How the flow will work for them
 
 Explain the core in a few sentences of your own, from [TUTORING.md](templates/hub/TUTORING.md): one small step at a time; a stage is planned from a diagnostic, so only real gaps become steps; they do the work and you give hints when asked; a step is done when they can do it alone; no quotas, deadlines or debt.
 
-Then settle these choices, one at a time, and write each into section 2 of the hub's `TUTORING.md`. Each has a default if they do not care.
+Then settle these choices, one at a time, and write each into section 2 of the hub's `TUTORING.md`. Each has a default if they do not care. The language of the files is already settled, in phase 2.
 
 | Choice | What to ask | If they do not care |
 | --- | --- | --- |
-| Language of records | In which language should the files be written? It may differ from the language of talk. | The language of talk |
 | The map | Do they want all branches drawn as one skill tree, [cognition-tree](https://github.com/jointsome0-lgtm/cognition-tree)? Show the picture in its README. | Yes; it reads the files that exist anyway |
 | Experience points | Should each step carry XP by its difficulty, so the tree shows bigger and smaller steps and a level? Describe it from [templates/options/XP.md](templates/options/XP.md). | No XP; it can be added later, and steps then count equally |
 | Saving | Commit each reviewed session locally? Keep a private remote copy, and where? | Local commits, no remote |
