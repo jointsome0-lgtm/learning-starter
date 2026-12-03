@@ -64,7 +64,7 @@ What the launcher does:
 - **Features off.** Apps, plugins, multi-agent, browser and computer use, goals, the sleep tool, hooks and memories.
 - **Skills and MCP servers off.** It finds every `SKILL.md` in the usual places and every server in `~/.codex/config.toml` and disables each for this session only. Nothing in the config is changed.
 - **Sandbox and approvals.** Writes stay inside the workspace, and approval requests go to Codex's reviewing subagent, not to a prompt for every commit. Change these three lines to your own taste before using it.
-- **Environment.** It passes `TMUX` and `TMUX_PANE` through, for drills that open a pane, and `TRAIL_ATLAS_STORE`, for the [reading log](../templates/options/README.md) if you use one.
+- **Environment.** It passes `TMUX` and `TMUX_PANE` through, for drills that open a pane, and `TRAIL_ATLAS_STORE`, for the [reading log](../templates/options/READING.md) if you use one.
 
 The instructions file is the same text as [agy/tutor.md](agy/tutor.md) plus what is specific to Codex: one command's output is cut near 10k tokens, so the files read at the start of a session are split over two or three calls; and Codex does not wake up when a background command ends, so after opening a drill pane the tutor yields and the learner writes when done. It assumes the root is `~/learn`; edit the paths if yours differs.
 
