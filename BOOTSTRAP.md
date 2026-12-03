@@ -141,3 +141,5 @@ Optional, and best after a few real sessions. A tutor needs few tools, and every
 Delete `SETUP.md` from the hub and commit. The hub and the branches now stand on their own and refer to each other, not to this kit. To start a session, the learner opens the agent in a branch folder and says what they want to do next.
 
 A new branch later follows phases 4 and 5 again: from the profile, with the learner, one at a time.
+
+The rest of [templates/options/](templates/options/README.md) is offered when its moment comes, not during setup: a reading log when a branch first leans on a book or long articles, locked branches when one branch starts to depend on another.

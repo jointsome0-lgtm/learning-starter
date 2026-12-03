@@ -29,7 +29,7 @@ agy
 | [templates/hub/](templates/hub/) | The hub: the learner's profile, the tutoring rules, the list of branches |
 | [templates/branch/](templates/branch/) | One learning branch: tutor rules, topics, progress |
 | [templates/stage/](templates/stage/) | One stage of a branch: its checklist and session record |
-| [templates/options/](templates/options/) | Things to add only if wanted: experience points, locked branches |
+| [templates/options/](templates/options/README.md) | Things to add only if wanted: experience points, locked branches, a reading log |
 | [examples/](examples/README.md) | Another learner's files, for reference |
 | [harness/](harness/README.md) | Settings that keep the agent lean: a tutor agent for `agy`, a deny list for Claude Code, a launcher for Codex |
 
