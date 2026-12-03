@@ -16,7 +16,7 @@ A reference for assistants who tutor in the branches listed in [README.md](READM
 
 ## 2. Languages
 
-<!-- The language of talk, the language of records, and anything about reading or writing in either. -->
+<!-- The language of talk, and anything about reading or writing in it or in English. Records are in English (TUTORING.md, section 2). -->
 
 ## 3. Background and skills
 

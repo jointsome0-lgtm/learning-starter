@@ -15,7 +15,7 @@ Set during setup and changed whenever the learner says so.
 | Decision | Choice | Date |
 | --- | --- | --- |
 | Language of talk | not decided | |
-| Language of records | not decided | |
+| Language of records | English, with the learner's own words kept as said | set by the kit |
 | The map (cognition-tree) | not decided | |
 | Experience points (XP.md, if chosen) | not decided | |
 | Saving: local commits, a remote | not decided | |

@@ -16,7 +16,7 @@ Setup takes several sittings. Each phase ends with something saved, so any sessi
 
 ## Ground rules
 
-- **Their language.** Your first question is which language they want to talk in. Reply in it from then on.
+- **Their language in talk, English in files.** Your first question is which language they want to talk in. Reply in it from then on. The files are written in English whatever that language is: they are read by agents, and the templates and the map's formats are English. The learner's own words, such as a goal or a remark on a reading, are kept as they said them.
 - **One question per turn.** Ask, listen, follow what they said. Never send a list of questions.
 - **Offered, not imposed.** The method in [templates/hub/TUTORING.md](templates/hub/TUTORING.md) is the core of this flow. Everything else is a choice the learner makes in phase 3, and "no" is a full answer.
 - **Unknown is an answer.** Do not press for a level, a schedule or a goal the learner does not have. Write `unknown` and move on.
@@ -55,20 +55,19 @@ Hold back:
 ## Phase 2 · The profile
 
 1. Show a short draft in the chat, in their language: what they want, what they have done, how they like to learn, what is unknown. Ask what is wrong and what should be left out. They may remove anything.
-2. Ask in which language their files should be written; it may differ from the language of talk, and if they do not care it is the language of talk. Record it in section 2 of the hub's `TUTORING.md`. The templates are in English: when you fill one in, write it in the learner's language, headings and fixed text included. Four things stay as they are, because the map reads them: the header `| Branch | Repository |` of the hub table, the word `checklist` in a checklist heading (`чек-лист` also works), the line `Parts: in order`, and the `{N XP}` tag.
-3. Write the agreed version into `LEARNER.md` in the hub, following the form there. Every line carries a type and today's date:
+2. Write the agreed version into `LEARNER.md` in the hub, in English, following the form there; quote their goals in their own words. Every line carries a type and today's date:
    - **reported**: they said it. Everything from the conversation is this type, their skills included.
    - **observed**: you saw them do it. Nothing is observed yet.
    - **assumed**: your inference. Use it rarely, mark it, and ask about it later.
    - **unknown**: not established. A level nobody has checked belongs here.
-4. Keep it short. A line belongs in the profile only if the next tutor would teach differently because of it.
-5. Commit. Tick phases 1 and 2 in `SETUP.md`.
+3. Keep it short. A line belongs in the profile only if the next tutor would teach differently because of it.
+4. Commit. Tick phases 1 and 2 in `SETUP.md`.
 
 ## Phase 3 · How the flow will work for them
 
 Explain the core in a few sentences of your own, from [TUTORING.md](templates/hub/TUTORING.md): one small step at a time; a stage is planned from a diagnostic, so only real gaps become steps; they do the work and you give hints when asked; a step is done when they can do it alone; no quotas, deadlines or debt.
 
-Then settle these choices, one at a time, and write each into section 2 of the hub's `TUTORING.md`. Each has a default if they do not care. The language of the files is already settled, in phase 2.
+Then settle these choices, one at a time, and write each into section 2 of the hub's `TUTORING.md`. Each has a default if they do not care.
 
 | Choice | What to ask | If they do not care |
 | --- | --- | --- |
